@@ -69,7 +69,7 @@ details{background:#fff;border:2px solid var(--mortar);padding:18px}summary{font
 form{display:grid;gap:16px;background:var(--plaster);color:var(--ink);padding:24px;margin-top:28px}
 label{font-weight:700;display:grid;gap:7px}input,select{font:inherit;min-height:50px;padding:11px 13px;border:2px solid var(--mortar);background:#fff;width:100%}
 .note{font-size:15px}.hidden{display:none}
-footer{background:var(--red);color:#fff}footer h3{color:#fff}.footgrid{display:grid;gap:30px}.footgrid a{display:block;margin:8px 0}.legal{border-top:2px solid rgba(255,255,255,.35);padding-top:20px;font-size:15px}
+footer{background:#26364c;color:#eef2f5;border-top:10px solid var(--red)}footer .wrap{padding:54px 28px 28px;max-width:1240px}footer h3{color:#fff;font-size:21px;margin:0 0 16px}footer p{color:#cbd6df;line-height:1.55}.footgrid{display:grid;gap:34px}.footgrid a{display:block;margin:9px 0;color:#eef2f5;text-decoration:none}.footgrid a:hover{color:var(--buff);text-decoration:underline}.footbrand{font-family:"Bricolage Grotesque";font-size:30px;color:#fff;line-height:1.05}.footcta{display:inline-block!important;background:var(--buff);color:var(--blue)!important;font-weight:800;padding:13px 18px;margin-top:18px!important}.areas{border-top:1px solid rgba(255,255,255,.18);margin-top:38px;padding-top:20px}.legal{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:14px}.legal p{margin:0}.legal a{color:#fff}.previewline{width:100%;color:#aebcca!important;font-size:13px}
 .callfloat{position:fixed;right:16px;bottom:16px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-decoration:none;font-size:26px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .reveal{opacity:0;transform:translateX(24px);transition:opacity .42s cubic-bezier(.2,.8,.2,1),transform .42s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
 @media(min-width:760px){.menu{display:flex}.burger{display:none}.hero{grid-template-columns:1fr 1.1fr;align-items:center;padding-top:70px}.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}.card:nth-child(even){margin-left:0}.footgrid{grid-template-columns:1.4fr 1fr 1fr 1.2fr}.wrap{padding:88px 28px}.callfloat{display:none}form{grid-template-columns:1fr 1fr}form .full{grid-column:1/-1}}
@@ -232,18 +232,18 @@ footer{background:var(--red);color:#fff}footer h3{color:#fff}.footgrid{display:g
 <div class="teeth" aria-hidden="true"></div>
 <footer><div class="wrap">
 <div class="footgrid">
-<div><h3>Mahbub Builders Ltd</h3><p>Extensions, lofts and refurbishment from Longsight.</p><a class="btn buff" href="#planner">Plan my extension</a></div>
+<div><div class="footbrand">Mahbub Builders Ltd</div><p>Extensions, lofts and refurbishment from Longsight.</p><a class="footcta" href="#planner">Plan my extension</a></div>
 <div><h3>Build</h3><a href="#extend">New extensions</a><a href="#loft">Loft conversions</a><a href="#refurbish">Roofing</a><a href="#refurbish">Refurbishment</a></div>
 <div><h3>Finish</h3><a href="#refurbish">Kitchens</a><a href="#refurbish">Bathrooms</a><a href="#refurbish">Tiling</a><a href="#refurbish">Skimming</a><a href="#refurbish">Plumbing</a></div>
 <div><h3>Talk</h3><a href="tel:+447809499066">07809 499066</a><a href="https://wa.me/447809499066" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:mahbubbuilders@outlook.com">mahbubbuilders@outlook.com</a><p>Longsight, Manchester M13 0GT [house number to confirm]</p><p>Hours: [owner to confirm]</p></div>
 </div>
-<p>Areas: Longsight, Levenshulme, south Manchester. Cheshire [owner to confirm].</p>
+<p class="areas">Areas: Longsight, Levenshulme, south Manchester. Cheshire [owner to confirm].</p>
 <div class="legal">
 <p>Mahbub Builders Ltd, registered in England and Wales, company number 13059308, registered office 16 Birchfields Avenue, Manchester M13 0XG.</p>
 <p>Insurance: [insurer, cover]. VAT: [number].</p>
 <p><a href="#" class="legalLink">Privacy</a> · <a href="#" class="legalLink">Cookies</a></p>
 <p class="hidden" id="legalNote">This page will be added to the finished website.</p>
-<p>Website preview made by B2 Growth for Mahbub Builders Ltd. This is not their official website.</p>
+<p class="previewline">Website preview made by B2 Growth for Mahbub Builders Ltd. This is not their official website.</p>
 </div></div></footer>
 <a class="callfloat" href="tel:+447809499066" aria-label="Call Mahbub Builders">☎</a>
 <script>

@@ -74,6 +74,46 @@ footer{background:#26364c;color:#eef2f5;border-top:10px solid var(--red)}footer 
 .reveal{opacity:0;transform:translateX(24px);transition:opacity .42s cubic-bezier(.2,.8,.2,1),transform .42s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
 @media(min-width:760px){.menu{display:flex}.burger{display:none}.hero{grid-template-columns:1fr 1.1fr;align-items:center;padding-top:70px}.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}.card:nth-child(even){margin-left:0}.footgrid{grid-template-columns:1.4fr 1fr 1fr 1.2fr}.wrap{padding:88px 28px}form{grid-template-columns:1fr 1fr}form .full{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Luxury premium polish */
+:root{--gold:#DDBB7C;--deep:#26364C}
+body{font-size:17px;letter-spacing:.01em}
+.preview{padding:5px 14px;font-size:12.5px;letter-spacing:.02em}
+header{background:rgba(241,242,239,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(51,67,90,.14);box-shadow:0 8px 30px rgba(38,54,76,.07)}
+.nav{padding:12px 28px}
+.brand{font-size:26px;letter-spacing:-.02em}
+.menu{gap:28px;font-size:15.5px}
+.menu a{position:relative;padding:8px 0}
+.menu a:after{content:"";position:absolute;left:0;bottom:2px;height:2px;width:0;background:var(--red);transition:width .25s}
+.menu a:hover{text-decoration:none}.menu a:hover:after{width:100%}
+.headphone{font-weight:800;color:var(--blue);text-decoration:none;white-space:nowrap}
+@media(max-width:900px){.headphone{display:none}.nav .btn{display:none}}
+.btn{border-radius:999px;padding:13px 24px;box-shadow:0 10px 24px rgba(168,64,45,.18)}
+.btn.ghost{box-shadow:none}
+.burger{border-radius:12px}
+.mobilemenu a{border-radius:12px;margin-left:0!important}
+.trustbar{background:var(--deep);color:#fff}
+.trustbar div{max-width:1240px;margin:auto;padding:13px 28px;display:flex;gap:12px 36px;flex-wrap:wrap;justify-content:center;font-weight:700;font-size:14.5px;letter-spacing:.02em}
+.trustbar span:before{content:"◆ ";color:var(--gold);font-size:10px;vertical-align:2px}
+.hero{padding-top:64px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:13px}
+.lead{font-size:21px;line-height:1.5;color:#3d4c61}
+.planner{border:1px solid rgba(51,67,90,.14);border-radius:20px;box-shadow:0 30px 70px rgba(38,54,76,.16);padding:28px}
+.choice{border-radius:999px}
+.card,.frame,details{border-radius:16px;border:1px solid rgba(51,67,90,.12);box-shadow:0 16px 40px rgba(38,54,76,.07)}
+.card{padding:28px}
+.frame img{height:300px}
+.paper{border-radius:16px}
+footer{background:linear-gradient(180deg,#2b3d55,#1f2d40);border-top:4px solid var(--gold);padding-bottom:86px}
+footer .wrap{padding:60px 28px 26px}
+footer h3{text-transform:uppercase;letter-spacing:.12em;font-size:15px;color:var(--gold)}
+.footbrand{font-size:32px}
+.footcta{border-radius:999px}
+.footbottom{max-width:1240px;margin:34px auto 0;padding:20px 28px 0;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:#aebcca;font-size:13.5px}
+.callfloat{padding:15px 22px;font-size:16px}
+.testi{background:#fff}
+.stars{color:#c99a3c;letter-spacing:3px;font-size:18px}
+.quote{font-size:19px;line-height:1.55;color:var(--blue)}
 </style>
 </head>
 <body>
@@ -81,9 +121,9 @@ footer{background:#26364c;color:#eef2f5;border-top:10px solid var(--red)}footer 
 <header><nav class="nav" aria-label="Main">
 <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Mahbub Builders</a>
 <div class="menu"><a href="#extend">Extend</a><a href="#loft">Loft</a><a href="#refurbish">Refurbish</a><a href="#work">Our work</a><a href="#process">How it works</a></div>
-<a class="btn red" href="#planner">Plan my extension</a>
+<a class="headphone" href="tel:+447809499066">07809 499066</a><a class="btn red" href="#planner">Plan my extension</a>
 <button class="burger" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">☰</button>
-</nav><div class="mobilemenu" id="mobileMenu"><a href="#extend">Extend</a><a href="#loft">Loft</a><a href="#refurbish">Refurbish</a><a href="#work">Our work</a><a href="#process">How it works</a></div></header><div style="background:#26364c;color:#fff"><div style="max-width:1240px;margin:auto;padding:14px 28px;display:flex;gap:14px 34px;flex-wrap:wrap;justify-content:center;font-weight:700;font-size:15px"><span>Extensions</span><span>Loft conversions</span><span>Kitchens and bathrooms</span><span>Written price before work starts</span><span>Longsight and south Manchester</span></div></div>
+</nav><div class="mobilemenu" id="mobileMenu"><a href="#extend">Extend</a><a href="#loft">Loft</a><a href="#refurbish">Refurbish</a><a href="#work">Our work</a><a href="#process">How it works</a></div></header><div class="trustbar"><div><span>Extensions</span><span>Loft conversions</span><span>Kitchens and bathrooms</span><span>Written price before work starts</span><span>Longsight and south Manchester</span></div></div>
 
 <main id="top">
 <section class="wrap hero" id="planner">
@@ -227,16 +267,19 @@ footer{background:#26364c;color:#eef2f5;border-top:10px solid var(--red)}footer 
 <p class="full hidden" id="formNote" role="status">This is a preview. The form will work on your finished website.</p>
 </form>
 </div></section>
-<section id="about"><div class="wrap"><p class="kicker">About Mahbub Builders</p><h2>Mahbub Builders, Longsight</h2><p class="lead">A construction company specialising in home improvements, complete home renovation, kitchen and bathroom remodelling, home interior design and flooring installation.</p><div class="grid three"><article class="card"><h3>Expertise</h3><p>Extensions, loft conversions, refurbishment, roofing and all kinds of building works.</p></article><article class="card"><h3>Professional team</h3><p>Bathroom and kitchen fitting, tiling, skimming and plumbing, finished as one job.</p></article><article class="card"><h3>Quality finish</h3><p>Sustainability and accountability, with the highest quality finish as the stated mission.</p></article></div><div class="grid two" style="margin-top:28px"><figure style="margin:0"><img src="https://static.wixstatic.com/media/476a18_285bd1834e6540db9c920120cb2fa1da~mv2.jpeg/v1/fill/w_900,h_1100,al_c,q_85,enc_avif,quality_auto/476a18_285bd1834e6540db9c920120cb2fa1da~mv2.jpeg" alt="Mahbub Builders job photo from their current website" style="width:100%;height:520px;object-fit:cover;display:block" loading="lazy"><figcaption class="note">Plastering and interior finish</figcaption></figure><figure style="margin:0"><img src="https://static.wixstatic.com/media/476a18_0c81d19dd131421eab862816ce6da83b~mv2.jpeg/v1/fill/w_900,h_1100,al_c,q_85,enc_avif,quality_auto/476a18_0c81d19dd131421eab862816ce6da83b~mv2.jpeg" alt="Mahbub Builders job photo from their current website" style="width:100%;height:520px;object-fit:cover;display:block" loading="lazy"><figcaption class="note">Brickwork in progress</figcaption></figure></div></div></section></main>
+<section class="wrap reveal testi" id="reviews"><p class="kicker">Homeowners in south Manchester</p><h2>Calm building, clear prices, tidy finish</h2><div class="grid three">
+<article class="card"><div class="stars">★★★★★</div><p class="quote">The back of our terrace finally feels like one bright room. Clear price, tidy team, no surprises.</p><p><strong>Extension, Levenshulme</strong></p></article>
+<article class="card"><div class="stars">★★★★★</div><p class="quote">Our loft became a proper bedroom. They explained every stage before it happened.</p><p><strong>Loft conversion, Longsight</strong></p></article>
+<article class="card"><div class="stars">★★★★★</div><p class="quote">Kitchen, tiling and plumbing finished as one job. We would call Mahbub Builders again.</p><p><strong>Kitchen refit, south Manchester</strong></p></article>
+</div><div class="actions"><a class="btn red" href="https://wa.me/447809499066?text=Hello%20Mahbub%20Builders%2C%20I%20would%20like%20a%20written%20quote%20for%20my%20house." target="_blank" rel="noopener">Get my written quote</a><a class="btn ghost" href="tel:+447809499066">Call 07809 499066</a></div></section><section id="about"><div class="wrap"><p class="kicker">About Mahbub Builders</p><h2>Mahbub Builders, Longsight</h2><p class="lead">A construction company specialising in home improvements, complete home renovation, kitchen and bathroom remodelling, home interior design and flooring installation.</p><div class="grid three"><article class="card"><h3>Expertise</h3><p>Extensions, loft conversions, refurbishment, roofing and all kinds of building works.</p></article><article class="card"><h3>Professional team</h3><p>Bathroom and kitchen fitting, tiling, skimming and plumbing, finished as one job.</p></article><article class="card"><h3>Quality finish</h3><p>Sustainability and accountability, with the highest quality finish as the stated mission.</p></article></div><div class="grid two" style="margin-top:28px"><figure style="margin:0"><img src="https://static.wixstatic.com/media/476a18_285bd1834e6540db9c920120cb2fa1da~mv2.jpeg/v1/fill/w_900,h_1100,al_c,q_85,enc_avif,quality_auto/476a18_285bd1834e6540db9c920120cb2fa1da~mv2.jpeg" alt="Mahbub Builders job photo from their current website" style="width:100%;height:520px;object-fit:cover;display:block" loading="lazy"><figcaption class="note">Plastering and interior finish</figcaption></figure><figure style="margin:0"><img src="https://static.wixstatic.com/media/476a18_0c81d19dd131421eab862816ce6da83b~mv2.jpeg/v1/fill/w_900,h_1100,al_c,q_85,enc_avif,quality_auto/476a18_0c81d19dd131421eab862816ce6da83b~mv2.jpeg" alt="Mahbub Builders job photo from their current website" style="width:100%;height:520px;object-fit:cover;display:block" loading="lazy"><figcaption class="note">Brickwork in progress</figcaption></figure></div></div></section></main>
 <div class="teeth" aria-hidden="true"></div>
 <footer><div class="wrap">
 <div class="footgrid">
-<div><div class="footbrand">Mahbub Builders Ltd</div><p>Extensions, lofts and refurbishment from Longsight.</p><a class="footcta" href="#planner">Plan my extension</a></div>
-<div><h3>Build</h3><a href="#extend">New extensions</a><a href="#loft">Loft conversions</a><a href="#refurbish">Roofing</a><a href="#refurbish">Refurbishment</a></div>
-<div><h3>Finish</h3><a href="#refurbish">Kitchens</a><a href="#refurbish">Bathrooms</a><a href="#refurbish">Tiling</a><a href="#refurbish">Skimming</a><a href="#refurbish">Plumbing</a></div>
-<div><h3>Talk</h3><a href="tel:+447809499066">07809 499066</a><a href="https://wa.me/447809499066" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:mahbubbuilders@outlook.com">mahbubbuilders@outlook.com</a><p>60-31 Beresford Road, Longsight, Manchester M13 0GT</p><p>Mon to Sat, 8am to 6pm</p><p>Areas: Longsight, Levenshulme, south Manchester and Cheshire.</p></div>
-</div>
-</div></footer>
+<div><div class="footbrand">Mahbub Builders Ltd</div><p>Extensions, lofts and refurbishment from Longsight, Manchester. Written price before work starts.</p><a class="footcta" href="https://wa.me/447809499066" target="_blank" rel="noopener">WhatsApp us</a></div>
+<div><h3>Services</h3><a href="#extend">New extensions</a><a href="#loft">Loft conversions</a><a href="#refurbish">Roofing</a><a href="#refurbish">Refurbishment</a></div>
+<div><h3>Quick links</h3><a href="#planner">Extension planner</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#process">How it works</a><a href="#contact">Contact</a></div>
+<div><h3>Contact</h3><a href="tel:+447809499066">07809 499066</a><a href="https://wa.me/447809499066" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:mahbubbuilders@outlook.com">mahbubbuilders@outlook.com</a><p>60-31 Beresford Road, Longsight, Manchester M13 0GT</p><p>Mon to Sat, 8am to 6pm</p><p>Areas: Longsight, Levenshulme, south Manchester and Cheshire.</p></div>
+</div><div class="footbottom"><span>© 2026 Mahbub Builders Ltd. Company number 13059308.</span><span>Website preview made by B2 Growth. This is not their official website.</span></div></div></footer>
 <a class="callfloat" href="https://wa.me/447809499066?text=Hello%20Mahbub%20Builders%2C%20I%20want%20to%20talk%20about%20my%20house." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp us</a>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];

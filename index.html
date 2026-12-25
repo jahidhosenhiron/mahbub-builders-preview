@@ -70,21 +70,20 @@ form{display:grid;gap:16px;background:var(--plaster);color:var(--ink);padding:24
 label{font-weight:700;display:grid;gap:7px}input,select{font:inherit;min-height:50px;padding:11px 13px;border:2px solid var(--mortar);background:#fff;width:100%}
 .note{font-size:15px}.hidden{display:none}
 footer{background:#26364c;color:#eef2f5;border-top:10px solid var(--red)}footer .wrap{padding:54px 28px 28px;max-width:1240px}footer h3{color:#fff;font-size:21px;margin:0 0 16px}footer p{color:#cbd6df;line-height:1.55}.footgrid{display:grid;gap:34px}.footgrid a{display:block;margin:9px 0;color:#eef2f5;text-decoration:none}.footgrid a:hover{color:var(--buff);text-decoration:underline}.footbrand{font-family:"Bricolage Grotesque";font-size:30px;color:#fff;line-height:1.05}.footcta{display:inline-block!important;background:var(--buff);color:var(--blue)!important;font-weight:800;padding:13px 18px;margin-top:18px!important}.areas{border-top:1px solid rgba(255,255,255,.18);margin-top:38px;padding-top:20px}.legal{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;font-size:14px}.legal p{margin:0}.legal a{color:#fff}.previewline{width:100%;color:#aebcca!important;font-size:13px}
-.callfloat{position:fixed;right:16px;bottom:16px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-decoration:none;font-size:26px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.callfloat{position:fixed;right:18px;bottom:18px;z-index:60;background:#1faa55;color:#fff;display:flex;align-items:center;gap:9px;padding:14px 18px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 12px 30px rgba(0,0,0,.28)}.callfloat:hover{background:#178a44}
 .reveal{opacity:0;transform:translateX(24px);transition:opacity .42s cubic-bezier(.2,.8,.2,1),transform .42s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
-@media(min-width:760px){.menu{display:flex}.burger{display:none}.hero{grid-template-columns:1fr 1.1fr;align-items:center;padding-top:70px}.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}.card:nth-child(even){margin-left:0}.footgrid{grid-template-columns:1.4fr 1fr 1fr 1.2fr}.wrap{padding:88px 28px}.callfloat{display:none}form{grid-template-columns:1fr 1fr}form .full{grid-column:1/-1}}
+@media(min-width:760px){.menu{display:flex}.burger{display:none}.hero{grid-template-columns:1fr 1.1fr;align-items:center;padding-top:70px}.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}.card:nth-child(even){margin-left:0}.footgrid{grid-template-columns:1.4fr 1fr 1fr 1.2fr}.wrap{padding:88px 28px}form{grid-template-columns:1fr 1fr}form .full{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <div class="preview">Website preview made by B2 Growth for Mahbub Builders Ltd. This is not their official website.</div>
-<div class="topstrip"><span>Longsight, Manchester</span><a href="tel:+447809499066">Call 07809 499066</a></div>
 <header><nav class="nav" aria-label="Main">
 <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Mahbub Builders</a>
 <div class="menu"><a href="#extend">Extend</a><a href="#loft">Loft</a><a href="#refurbish">Refurbish</a><a href="#work">Our work</a><a href="#process">How it works</a></div>
 <a class="btn red" href="#planner">Plan my extension</a>
 <button class="burger" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">☰</button>
-</nav><div class="mobilemenu" id="mobileMenu"><a href="#extend">Extend</a><a href="#loft">Loft</a><a href="#refurbish">Refurbish</a><a href="#work">Our work</a><a href="#process">How it works</a></div></header>
+</nav><div class="mobilemenu" id="mobileMenu"><a href="#extend">Extend</a><a href="#loft">Loft</a><a href="#refurbish">Refurbish</a><a href="#work">Our work</a><a href="#process">How it works</a></div></header><div style="background:#26364c;color:#fff"><div style="max-width:1240px;margin:auto;padding:14px 28px;display:flex;gap:14px 34px;flex-wrap:wrap;justify-content:center;font-weight:700;font-size:15px"><span>Extensions</span><span>Loft conversions</span><span>Kitchens and bathrooms</span><span>Written price before work starts</span><span>Longsight and south Manchester</span></div></div>
 
 <main id="top">
 <section class="wrap hero" id="planner">
@@ -238,7 +237,7 @@ footer{background:#26364c;color:#eef2f5;border-top:10px solid var(--red)}footer 
 <div><h3>Talk</h3><a href="tel:+447809499066">07809 499066</a><a href="https://wa.me/447809499066" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:mahbubbuilders@outlook.com">mahbubbuilders@outlook.com</a><p>60-31 Beresford Road, Longsight, Manchester M13 0GT</p><p>Mon to Sat, 8am to 6pm</p><p>Areas: Longsight, Levenshulme, south Manchester and Cheshire.</p></div>
 </div>
 </div></footer>
-<a class="callfloat" href="tel:+447809499066" aria-label="Call Mahbub Builders">☎</a>
+<a class="callfloat" href="https://wa.me/447809499066?text=Hello%20Mahbub%20Builders%2C%20I%20want%20to%20talk%20about%20my%20house." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp us</a>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let house='Terrace',depth=3,loft=false;
